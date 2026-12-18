@@ -1,0 +1,202 @@
+{
+  "mode": "deterministic tool orchestration demo, not an LLM run",
+  "evidence": [
+    {
+      "tool": "benchmark_summary",
+      "args": {},
+      "output": {
+        "summary": [
+          {
+            "method": "cold",
+            "instances": 18,
+            "optimal": 18,
+            "median_runtime_s": 0.533888859000001,
+            "mean_runtime_s": 0.6110993489444481,
+            "median_iterations": 14.0,
+            "mean_recourse_solves": 75.88888888888889,
+            "max_gap_pct": 5.82108894114747e-13,
+            "max_oracle_regret_pct": 3.1951421351908024e-14,
+            "median_fallback_share_pct": 3.940899425651371
+          },
+          {
+            "method": "extensive_form",
+            "instances": 18,
+            "optimal": 18,
+            "median_runtime_s": 0.2412831725000046,
+            "mean_runtime_s": 0.2762057448333305,
+            "median_iterations": null,
+            "mean_recourse_solves": null,
+            "max_gap_pct": 1.5633308883809863e-14,
+            "max_oracle_regret_pct": 0.0,
+            "median_fallback_share_pct": 3.94089942565137
+          },
+          {
+            "method": "greedy_seed",
+            "instances": 18,
+            "optimal": 18,
+            "median_runtime_s": 0.451908182000011,
+            "mean_runtime_s": 0.5786906576111304,
+            "median_iterations": 12.0,
+            "mean_recourse_solves": 67.0,
+            "max_gap_pct": 2.7630768840646648e-11,
+            "max_oracle_regret_pct": 3.1951421351908024e-14,
+            "median_fallback_share_pct": 3.940899425651371
+          },
+          {
+            "method": "ml_seed",
+            "instances": 18,
+            "optimal": 18,
+            "median_runtime_s": 0.5592584444999034,
+            "mean_runtime_s": 0.6265413504444078,
+            "median_iterations": 14.0,
+            "mean_recourse_solves": 76.88888888888889,
+            "max_gap_pct": 5.82108894114747e-13,
+            "max_oracle_regret_pct": 3.1951421351908024e-14,
+            "median_fallback_share_pct": 3.940899425651371
+          },
+          {
+            "method": "random_seed",
+            "instances": 18,
+            "optimal": 18,
+            "median_runtime_s": 0.5315010384999255,
+            "mean_runtime_s": 0.590091908388893,
+            "median_iterations": 12.5,
+            "mean_recourse_solves": 72.72222222222223,
+            "max_gap_pct": 4.298863597235898e-13,
+            "max_oracle_regret_pct": 3.1951421351908024e-14,
+            "median_fallback_share_pct": 3.940899425651371
+          }
+        ],
+        "paired_against_cold": {
+          "random_seed": {
+            "median_relative_runtime_reduction_pct": 0.44743403568454665,
+            "instances_faster_than_cold": 10,
+            "paired_instances": 18
+          },
+          "greedy_seed": {
+            "median_relative_runtime_reduction_pct": 17.73756156487857,
+            "instances_faster_than_cold": 13,
+            "paired_instances": 18
+          },
+          "ml_seed": {
+            "median_relative_runtime_reduction_pct": -3.692713758514462,
+            "instances_faster_than_cold": 8,
+            "paired_instances": 18
+          }
+        },
+        "metadata": {
+          "train_instances": 60,
+          "test_instances": 18,
+          "train_seeds": [
+            100,
+            159
+          ],
+          "test_seeds": [
+            1000,
+            1017
+          ],
+          "test_site_counts": [
+            9,
+            11,
+            13
+          ],
+          "train_site_count_range": [
+            7,
+            11
+          ],
+          "training_wall_time_s": 8.481931675999931,
+          "model_fit_s": 0.2848093450000988,
+          "training_open_rate": 0.6511627906976745,
+          "classification_metrics": {
+            "predicted_open": {
+              "balanced_accuracy": 0.7617121671722278,
+              "f1": 0.8613138686131386,
+              "precision": 0.8137931034482758,
+              "recall": 0.9147286821705426
+            },
+            "greedy_open": {
+              "balanced_accuracy": 0.7082912032355915,
+              "f1": 0.7654320987654321,
+              "precision": 0.8157894736842105,
+              "recall": 0.7209302325581395
+            },
+            "random_open": {
+              "balanced_accuracy": 0.4994944388270981,
+              "f1": 0.6511627906976745,
+              "precision": 0.6511627906976745,
+              "recall": 0.6511627906976745
+            }
+          },
+          "numpy": "2.3.5",
+          "scipy": "1.17.0",
+          "sklearn": "1.8.0",
+          "python": "3.12.16",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+          "time_limit_s": 35.0,
+          "experimental_wall_time_s": 57.71611880399996,
+          "quick": false,
+          "caveats": [
+            "Synthetic edge workloads and modeled latency; no hardware measurements.",
+            "Training time excluded from online runtime and reported separately.",
+            "One run per paired seed; wall clock depends on hardware and load.",
+            "Site-level labels may not be unique when multiple first-stage optima exist."
+          ]
+        }
+      }
+    },
+    {
+      "tool": "inspect_instance",
+      "args": {
+        "seed": 1000,
+        "n": 9,
+        "m": 17,
+        "s": 5
+      },
+      "output": {
+        "seed": 1000,
+        "zones": 17,
+        "candidate_sites": 9,
+        "scenarios": 5,
+        "mean_demand": 152.143,
+        "total_capacity": 267.167,
+        "latency_limit_ms": 18.0,
+        "eligible_link_share": 0.627,
+        "workload_model": "synthetic; scenario demand plus local hotspot"
+      }
+    },
+    {
+      "tool": "solve_instance",
+      "args": {
+        "seed": 1000,
+        "n": 9,
+        "m": 17,
+        "s": 5,
+        "method": "ml"
+      },
+      "output": {
+        "instance": {
+          "seed": 1000,
+          "zones": 17,
+          "candidate_sites": 9,
+          "scenarios": 5,
+          "mean_demand": 152.143,
+          "total_capacity": 267.167,
+          "latency_limit_ms": 18.0,
+          "eligible_link_share": 0.627,
+          "workload_model": "synthetic; scenario demand plus local hotspot"
+        },
+        "method": "ml_seed",
+        "objective": 371.1005456550746,
+        "lower_bound": 371.1005456550746,
+        "gap_pct": 0.0,
+        "solver_runtime_s": 0.170698582,
+        "status": "optimal",
+        "opened_sites": 5,
+        "fallback_share_pct": 3.7141729620647412,
+        "iterations": 8,
+        "recourse_solves": 40,
+        "note": "Synthetic problem; runtime excludes optional model fitting."
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "train_instances": 60,
+  "test_instances": 18,
+  "train_seeds": [
+    100,
+    159
+  ],
+  "test_seeds": [
+    1000,
+    1017
+  ],
+  "test_site_counts": [
+    9,
+    11,
+    13
+  ],
+  "train_site_count_range": [
+    7,
+    11
+  ],
+  "training_wall_time_s": 8.481931675999931,
+  "model_fit_s": 0.2848093450000988,
+  "training_open_rate": 0.6511627906976745,
+  "classification_metrics": {
+    "predicted_open": {
+      "balanced_accuracy": 0.7617121671722278,
+      "f1": 0.8613138686131386,
+      "precision": 0.8137931034482758,
+      "recall": 0.9147286821705426
+    },
+    "greedy_open": {
+      "balanced_accuracy": 0.7082912032355915,
+      "f1": 0.7654320987654321,
+      "precision": 0.8157894736842105,
+      "recall": 0.7209302325581395
+    },
+    "random_open": {
+      "balanced_accuracy": 0.4994944388270981,
+      "f1": 0.6511627906976745,
+      "precision": 0.6511627906976745,
+      "recall": 0.6511627906976745
+    }
+  },
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "time_limit_s": 35.0,
+  "experimental_wall_time_s": 57.71611880399996,
+  "quick": false,
+  "caveats": [
+    "Synthetic edge workloads and modeled latency; no hardware measurements.",
+    "Training time excluded from online runtime and reported separately.",
+    "One run per paired seed; wall clock depends on hardware and load.",
+    "Site-level labels may not be unique when multiple first-stage optima exist."
+  ]
+}
